@@ -1,0 +1,62 @@
+; Scene 1A: Welcome to Winter Wonderland!
+
+
+# Scene-1A
+@back black
+; get the player name at startup
+@input MC summary:"Hello there, what is your name?"
+@stop
+; play relaxing cafe music here (when available)
+; play cafe door open (when available)
+; show the cafe interior (when available)
+
+With a heavy sigh, I push open the café door.[wait 0.6] The smell of freshly baked goods and warm drinks greets me, while the cozy warmth slowly seeps into my frozen limbs, lifting my spirits just a little.
+The place had only opened recently, a small but inviting café away from the busier streets.[-] Probably why I'm the only one here.
+
+Unknown: Sit down, dear. I'll be out in a minute!
+A cheerful voice calls out from the back of the café.
+I sit by the window farthest from the entrance, brushing away the condensation to get a better view of the snowflakes drifting past.
+MC: <i>Beautiful.<i/>
+
+They say every snowflake is unique.[-] I wonder when I stopped believing my life could be, too.
+I stretch a little, my muscles sore from sitting at my desk all day.[-] I wonder if this place will become another favorite, or just another café to cross off my list.
+My gaze drifts toward the counter again.[-] A rich, creamy hot chocolate would be perfect right about now.
+
+Unknown: Oh, apologies, dear.[wait 0.5] I had a few things to take care of.
+
+The sudden voice pulls me from my thoughts, and I turn to find a woman standing beside me.
+The woman, who appears to be the barista, dreamily watches the snowflakes drift past the window. Judging by her apron, she must be the barista.
+Yet her attention seems to be elsewhere, her eyes following the snowflakes as they drift past the window.
+
+; fairy appears here(when available)
+; fairy, smile
+Unknown: Beautiful, aren't they?
+Unknown: The way they dance, as though only they can hear winter's melody.
+
+; fairy disappears here
+With a tired smile, I nod, following her gaze.
+MC: It's like something out of a fairy tale.
+Unknown: Oh? So you enjoy fairy tales, dear?
+
+I turn back to her, surprised by the sudden change in her tone.[-] The wistfulness from moments ago is gone, replaced by an almost childlike eagerness and a spark in her eyes.
+
+; show fairy, surprised
+MC: I guess? I me—[wait 0.5][resetText]
+; show fairy, smile
+Unknown: How wonderful![wait 0.5] And here I was, wondering who to share it with!
+She claps her hands together, beaming at me.
+; fairy disappears here
+A split second later, there's a book on the table in front of me. I glance down at its worn cover. It looks as though it might fall apart at any moment.
+MC: I don't think I—[wait 0.5][resetText]
+
+I offer her a polite smile before setting my hot chocolate aside to make room for the book.
+When I look up again, she's still standing there, smiling at me expectantly.
+
+MC: Oh, right. I haven't placed my orde—wait…
+
+My gaze flickers between the cup and the woman.
+; show fairy surprised here
+Unknown: Don't be shy! Go on, open it!
+; hide fairy here
+
+With each passing second, the silence grows more uncomfortable.[-] I avert my eyes and fumble with the book, all too aware that she's still staring at me.

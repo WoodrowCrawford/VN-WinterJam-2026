@@ -19,6 +19,12 @@
             "group": "ChoiceHandlers/5dc9c36c-3245-404c-8082-1fc5bf47d0bf"
         },
         {
+            "guid": "da1b80d02921e43aba5bb3e9f85036a9",
+            "prefix": "Scripts",
+            "path": "Scene-1A",
+            "group": ""
+        },
+        {
             "guid": "7bf06fa813bb9c34daf521998fa72ab1",
             "prefix": "Spawn",
             "path": "Animate",
